@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Felicitaciones!</title>
+<style>
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    }
+    .card {
+        width: min(600px, 100%);
+        background: #fff;
+        border-radius: 22px;
+        padding: 42px 30px;
+        text-align: center;
+        box-shadow: 0 15px 45px rgba(0,0,0,.16);
+    }
+    .emoji { font-size: 70px; }
+    h1 {
+        margin: 12px 0;
+        color: #111827;
+        font-size: 40px;
+    }
+    p {
+        color: #4b5563;
+        font-size: 20px;
+        line-height: 1.5;
+        margin: 12px 0;
+    }
+    .number {
+        font-size: 30px;
+        font-weight: 800;
+        color: #2563eb;
+    }
+    button {
+        border: 0;
+        margin-top: 22px;
+        padding: 16px 30px;
+        border-radius: 10px;
+        background: #2563eb;
+        color: white;
+        font-size: 18px;
+        font-weight: 700;
+        cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    #message {
+        display: none;
+        margin-top: 18px;
+        color: #374151;
+        font-size: 15px;
+    }
+</style>
+</head>
+<body>
+    <main class="card">
+        <div class="emoji">🎉</div>
+        <h1>¡FELICITACIONES!</h1>
+        <p>Has sido seleccionado para recibir</p>
+        <div class="number">60 remeras firmadas</div>
+        <p>¡No te pierdas esta oportunidad!</p>
+
+        <button type="button" onclick="mostrarMensaje()">RECLAMAR PREMIO</button>
+
+        <div id="message">
+            Gracias por participar.
+        </div>
+    </main>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+</body>
+</html>
